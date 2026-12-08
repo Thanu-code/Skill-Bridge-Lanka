@@ -21,6 +21,28 @@ A full-stack career-development platform that helps Sri Lankan IT students asses
 - **Authentication:** JWT and BCrypt
 - **Build Tools:** Maven and npm
 
+## Screenshots
+
+| Home | Skill Level |
+|------|-------------|
+| <img src="screenshots/Home.jpeg" width="400"> | <img src="screenshots/skill%20level.jpeg" width="400"> |
+
+| Quiz | Skill Gap |
+|------|-----------|
+| <img src="screenshots/quiz.jpeg" width="400"> | <img src="screenshots/skill%20gap.jpeg" width="400"> |
+
+| Improve Skills | Courses |
+|----------------|---------|
+| <img src="screenshots/improve%20skills.jpeg" width="400"> | <img src="screenshots/courses.jpeg" width="400"> |
+
+| Job Analysis | Progression |
+|--------------|-------------|
+| <img src="screenshots/job%20analysis.jpeg" width="400"> | <img src="screenshots/progression.jpeg" width="400"> |
+
+| Counselling | Book Counselling |
+|-------------|------------------|
+| <img src="screenshots/counselling.jpeg" width="400"> | <img src="screenshots/Book%20counselling.jpeg" width="400"> |
+
 ## Project Structure
 
 ```text
@@ -111,25 +133,3 @@ npm run build
 # Backend
 ./mvnw test
 
-
-## Screenshots
-
-| Home | Skill Level |
-|------|-------------|
-| <img src="screenshots/Home.jpeg" width="400"> | <img src="screenshots/skill%20level.jpeg" width="400"> |
-
-| Quiz | Skill Gap |
-|------|-----------|
-| <img src="screenshots/quiz.jpeg" width="400"> | <img src="screenshots/skill%20gap.jpeg" width="400"> |
-
-| Improve Skills | Courses |
-|----------------|---------|
-| <img src="screenshots/improve%20skills.jpeg" width="400"> | <img src="screenshots/courses.jpeg" width="400"> |
-
-| Job Analysis | Progression |
-|--------------|-------------|
-| <img src="screenshots/job%20analysis.jpeg" width="400"> | <img src="screenshots/progression.jpeg" width="400"> |
-
-| Counselling | Book Counselling |
-|-------------|------------------|
-| <img src="screenshots/counselling.jpeg" width="400"> | <img src="screenshots/Book%20counselling.jpeg" width="400"> |
